@@ -5,7 +5,7 @@ const CareerStats = () => {
     <section className={styles.careerStatsContainer}>
       <div className={`container ${styles.stats}`}>
         <article className={styles.statItem}>
-          <h3 className={styles.statHeader}>7+ Years</h3>
+          <h3 className={styles.statHeader}>6+ Years</h3>
           <p className={styles.statText}>Program Design Experience</p>
         </article>
         <article className={styles.statItem}>

@@ -11,8 +11,8 @@ const HomeHero = () => {
             Sara Nenada
           </h1>
           <p className={styles.subtitle}>
-            UX designer and instructional designer focused on clarity,
-            usability, and solutions shaped by real user insight.
+            Instructional and UX designer focused on clarity, usability, and
+            solutions shaped by real user insight.
           </p>
 
           <ResumeButton />
